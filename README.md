@@ -75,10 +75,7 @@ Creative Commons Attribution-NonCommercial 4.0 International license
 (CC BY-NC 4.0). See [LICENSE](LICENSE) for the full text, or
 <https://creativecommons.org/licenses/by-nc/4.0/> for a summary.
 
-You may share and adapt this material for **non-commercial** purposes with
-attribution; **commercial use is not permitted**.
-
 Note: this license covers only the authors' own code and derived data. The
 underlying JDRBE examination questions are copyrighted by the Japan
-Radiological Society and are **not** included in this repository. Each
+Radiological Society and are not included in this repository. Each
 evaluated model remains subject to its own upstream license.
