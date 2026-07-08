@@ -1,0 +1,20 @@
+model: zai-glm-4.6v-flash_enjp_nothink_seed2
+server:
+  base_url: http://localhost:8000/v1
+  model_name: zai-org/GLM-4.6V-Flash
+mode: vision
+prompt: prompts/vision/enjp.txt
+questions_subdir: questions
+parameters:
+  max_tokens: 40000
+  temperature: 0.8
+  seed: 2
+  top_p: 0.6
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: false
+  top_k: 2
+  repetition_penalty: 1.1
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

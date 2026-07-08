@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+*.from_matrix.csv
+validation_review_*.html

@@ -1,0 +1,19 @@
+model: openbmb-minicpm-v-4.5_enjp_think_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: openbmb/MiniCPM-V-4_5
+mode: text
+prompt: prompts/text/enjp.txt
+questions_subdir: questions
+parameters:
+  max_tokens: 36864
+  temperature: 0.6
+  seed: 0
+  top_p: 0.95
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: true
+  top_k: 20
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

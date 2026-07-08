@@ -1,0 +1,16 @@
+model: cohere-aya-vision-8b_en_nothink_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: CohereLabs/aya-vision-8b
+mode: text
+prompt: prompts/text/default_en.txt
+questions_subdir: questions_en/gpt-5.4
+parameters:
+  max_tokens: 12288
+  temperature: 0.3
+  seed: 0
+extra_body:
+merge_system_into_user: true
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

@@ -1,0 +1,18 @@
+model: moonshot-kimi-k2.6_en_nothink_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: moonshotai/Kimi-K2.6
+mode: vision
+prompt: prompts/vision/default_en.txt
+questions_subdir: questions_en/gpt-5.4
+parameters:
+  max_tokens: 40000
+  temperature: 0.6
+  seed: 0
+  top_p: 0.95
+extra_body:
+  chat_template_kwargs:
+    thinking: false
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

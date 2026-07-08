@@ -1,0 +1,21 @@
+model: alibaba-qwen3.6-35b-a3b_en_nothink_seed1
+server:
+  base_url: http://localhost:8000/v1
+  model_name: Qwen/Qwen3.6-35B-A3B
+mode: text
+prompt: prompts/text/default_en.txt
+questions_subdir: questions_en/gpt-5.4
+parameters:
+  max_tokens: 40000
+  temperature: 0.7
+  seed: 1
+  top_p: 0.8
+  presence_penalty: 1.5
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: false
+  top_k: 20
+  min_p: 0.0
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

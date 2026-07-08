@@ -1,0 +1,18 @@
+model: microsoft-phi4-rv-15b-mergefix_enjp_think_seed2
+server:
+  base_url: http://localhost:8000/v1
+  model_name: microsoft/Phi-4-Reasoning-Vision-15B
+mode: text
+prompt: prompts/text/enjp.txt
+questions_subdir: questions
+parameters:
+  max_tokens: 12288
+  temperature: 0.8
+  seed: 2
+  top_p: 0.95
+extra_body:
+  top_k: 50
+merge_system_into_user: true
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

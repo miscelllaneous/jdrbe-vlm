@@ -1,0 +1,16 @@
+model: meta-llama4-maverick-fp8_jp_nothink_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8
+mode: text
+prompt: prompts/text/default.txt
+questions_subdir: questions
+parameters:
+  max_tokens: 40000
+  temperature: 0.6
+  seed: 0
+  top_p: 0.9
+extra_body:
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

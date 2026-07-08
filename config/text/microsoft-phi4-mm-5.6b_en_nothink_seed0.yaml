@@ -1,0 +1,17 @@
+model: microsoft-phi4-mm-5.6b_en_nothink_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: microsoft/Phi-4-multimodal-instruct
+mode: text
+prompt: prompts/text/default_en.txt
+questions_subdir: questions_en/gpt-5.4
+parameters:
+  max_tokens: 40000
+  temperature: 0.0
+  seed: 0
+  top_p: 1.0
+extra_body:
+  top_k: 1
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32

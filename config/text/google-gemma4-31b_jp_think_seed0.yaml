@@ -1,0 +1,19 @@
+model: google-gemma4-31b_jp_think_seed0
+server:
+  base_url: http://localhost:8000/v1
+  model_name: google/gemma-4-31B-it
+mode: text
+prompt: prompts/text/default.txt
+questions_subdir: questions
+parameters:
+  max_tokens: 40000
+  temperature: 1.0
+  seed: 0
+  top_p: 0.95
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: true
+  top_k: 64
+years: [2021, 2023, 2024, 2025]
+skip_if_exists: true
+n_workers: 32
