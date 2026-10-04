@@ -1,0 +1,6 @@
+jp    think    models=17  n2025=94  n_other=233  Spearman=0.953 (95% CI 0.863-0.966)  Kendall=0.838  top-5 overlap=4/5  mean(acc2025-acc_other)=+0.56 pp (range -6.60 to +5.78)
+jp    nothink  models=17  n2025=94  n_other=233  Spearman=0.923 (95% CI 0.799-0.949)  Kendall=0.785  top-5 overlap=3/5  mean(acc2025-acc_other)=-1.28 pp (range -10.04 to +4.59)
+en    think    models=22  n2025=94  n_other=233  Spearman=0.953 (95% CI 0.877-0.969)  Kendall=0.833  top-5 overlap=4/5  mean(acc2025-acc_other)=+1.18 pp (range -5.70 to +9.18)
+en    nothink  models=27  n2025=94  n_other=233  Spearman=0.950 (95% CI 0.878-0.965)  Kendall=0.843  top-5 overlap=4/5  mean(acc2025-acc_other)=+0.80 pp (range -7.78 to +8.31)
+enjp  think    models=17  n2025=94  n_other=233  Spearman=0.963 (95% CI 0.885-0.976)  Kendall=0.863  top-5 overlap=4/5  mean(acc2025-acc_other)=-0.61 pp (range -6.85 to +4.12)
+enjp  nothink  models=17  n2025=94  n_other=233  Spearman=0.929 (95% CI 0.793-0.953)  Kendall=0.794  top-5 overlap=4/5  mean(acc2025-acc_other)=-1.50 pp (range -8.80 to +3.89)

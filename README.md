@@ -23,6 +23,14 @@ Evaluation code and results for open-weight vision-language models on the Japane
 |---|---|
 | `reproduce_from_matrix.py` | Reproduces `metrics_per_seed` and `metrics_aggregate` from `question_correctness_matrix.csv` alone. |
 | `stats_bootstrap.py` | Builds `stats_paired_bootstrap.csv` (all-seed effect sizes, BCa CI, permutation p-values, BH) from `question_correctness_matrix.csv` alone. |
+| `rank_stability_2025.py` | Rank stability of model accuracy between the 2025 questions and the 2021, 2023, and 2024 questions (Spearman and Kendall correlations with bootstrap CI). |
+| `sensitivity_bootstrap.py` | Sensitivity of the reported CIs to the number of runs (question-only, nested, and crossed resampling of questions and runs). |
+
+#### GPU memory measurement
+
+| Directory | Description |
+|---|---|
+| `lora_gemma_image/` | Peak GPU memory of gemma-4-31B-it (BF16) with image input on one 96-GB GPU, for inference and LoRA fine-tuning on VQA-RAD. Has its own `pyproject.toml`; measured values are in `results.jsonl`. |
 
 ### `results/`
 
@@ -46,6 +54,8 @@ Evaluation code and results for open-weight vision-language models on the Japane
 | `human_subset_2025.csv` | 2025 exam subset accuracy with Wilson 95% CI |
 | `year_subset_accuracy.csv` | Per-year accuracy breakdown |
 | `tokens_aggregate.csv` | Per-model mean token counts (thinking / post-thinking / total) |
+| `rank_stability_2025.csv`, `rank_stability_2025_summary.txt` | Per-model accuracy and rank on the 2025 vs 2021-2024 questions, with rank correlations |
+| `sensitivity_bootstrap.csv`, `sensitivity_bootstrap_summary.txt` | CI bounds under each resampling scheme and single-run effect estimates |
 
 ### `config/`
 
@@ -66,6 +76,10 @@ uv run python -m src.reproduce_from_matrix
 
 # All-seed bootstrap/permutation significance (also from the matrix alone)
 uv run python -m src.stats_bootstrap
+
+# Additional analyses (also from the matrix alone)
+uv run python -m src.rank_stability_2025
+uv run python -m src.sensitivity_bootstrap
 ```
 
 ## License
